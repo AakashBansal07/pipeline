@@ -1,0 +1,497 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.19.0
+2 info using node@v24.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\PRADEEP BANSAL\Documents\Codex\2026-09-19\mak\apps\dashboard\.npmrc
+5 silly config load:file:C:\Users\PRADEEP BANSAL\.npmrc
+6 silly config load:file:C:\Users\PRADEEP BANSAL\Documents\Codex\2026-09-19\mak\apps\dashboard\etc\npmrc
+7 verbose title npm install
+8 verbose argv "--prefix" "apps/dashboard" "--cache" "C:\\Users\\PRADEEP BANSAL\\Documents\\Codex\\2026-09-19\\mak\\work\\npm-cache" "install"
+9 verbose logfile logs-max:10 dir:C:\Users\PRADEEP BANSAL\Documents\Codex\2026-09-19\mak\work\npm-cache\_logs\2026-09-19T16_57_33_911Z-
+10 verbose logfile C:\Users\PRADEEP BANSAL\Documents\Codex\2026-09-19\mak\work\npm-cache\_logs\2026-09-19T16_57_33_911Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest vite@latest
+15 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 416ms
+17 http fetch GET 200 https://registry.npmjs.org/vite 3363ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/vite set size:undefined disposed:false
+19 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+20 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 496ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+23 silly fetch manifest @vitejs/devtools@^0.7.1
+24 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools 49ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools set size:undefined disposed:false
+27 silly fetch manifest @vitejs/devtools-oxc@^0.7.5
+28 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-oxc 45ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-oxc set size:undefined disposed:false
+31 silly fetch manifest @vitejs/devtools-rolldown@^0.7.5
+32 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-rolldown 44ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-rolldown set size:undefined disposed:false
+35 silly fetch manifest @vitejs/devtools-vite@^0.7.5
+36 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-vite 48ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vite set size:undefined disposed:false
+39 silly fetch manifest @vitejs/devtools-vitest@^0.7.5
+40 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools-vitest 43ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools-vitest set size:undefined disposed:false
+43 silly fetch manifest vitest@*
+44 silly packumentCache full:https://registry.npmjs.org/vitest cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/vitest 166ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/vitest set size:undefined disposed:false
+47 silly fetch manifest @edge-runtime/vm@*
+48 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@edge-runtime%2fvm 56ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/@edge-runtime%2fvm set size:undefined disposed:false
+51 silly fetch manifest @opentelemetry/api@^1.9.0
+52 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 57ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+55 silly fetch manifest @vitest/browser-playwright@5.0.1
+56 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-playwright 48ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-playwright set size:undefined disposed:false
+59 silly fetch manifest playwright@*
+60 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/playwright 1245ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/playwright set size:undefined disposed:false
+63 silly fetch manifest @vitest/browser-preview@5.0.1
+64 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-preview 53ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-preview set size:undefined disposed:false
+67 silly fetch manifest @vitest/browser-webdriverio@^5.0.0-beta.5 || >=5.0.0
+68 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser-webdriverio 82ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser-webdriverio set size:undefined disposed:false
+71 silly fetch manifest webdriverio@*
+72 silly packumentCache full:https://registry.npmjs.org/webdriverio cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/webdriverio 276ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/webdriverio set size:undefined disposed:false
+75 silly fetch manifest puppeteer-core@>=22.x <=24.x
+76 silly packumentCache full:https://registry.npmjs.org/puppeteer-core cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/puppeteer-core 142ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/puppeteer-core set size:undefined disposed:false
+79 silly fetch manifest @vitest/coverage-istanbul@5.0.1
+80 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/@vitest%2fcoverage-istanbul 71ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-istanbul set size:undefined disposed:false
+83 silly fetch manifest @vitest/coverage-v8@5.0.1
+84 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/@vitest%2fcoverage-v8 70ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@vitest%2fcoverage-v8 set size:undefined disposed:false
+87 silly fetch manifest @vitest/browser@5.0.1
+88 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser cache-miss
+89 http fetch GET 200 https://registry.npmjs.org/@vitest%2fbrowser 103ms (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/@vitest%2fbrowser set size:undefined disposed:false
+91 silly fetch manifest @vitest/ui@5.0.1
+92 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/@vitest%2fui 383ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/@vitest%2fui set size:undefined disposed:false
+95 silly fetch manifest happy-dom@*
+96 silly packumentCache full:https://registry.npmjs.org/happy-dom cache-miss
+97 http fetch GET 200 https://registry.npmjs.org/happy-dom 426ms (cache miss)
+98 silly packumentCache full:https://registry.npmjs.org/happy-dom set size:undefined disposed:false
+99 silly fetch manifest jsdom@*
+100 silly packumentCache full:https://registry.npmjs.org/jsdom cache-miss
+101 http fetch GET 200 https://registry.npmjs.org/jsdom 83ms (cache miss)
+102 silly packumentCache full:https://registry.npmjs.org/jsdom set size:undefined disposed:false
+103 silly fetch manifest canvas@^3.2.3
+104 silly packumentCache full:https://registry.npmjs.org/canvas cache-miss
+105 http fetch GET 200 https://registry.npmjs.org/canvas 48ms (cache miss)
+106 silly packumentCache full:https://registry.npmjs.org/canvas set size:undefined disposed:false
+107 silly fetch manifest esbuild@^0.27.0 || ^0.28.0
+108 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+109 http fetch GET 200 https://registry.npmjs.org/esbuild 181ms (cache miss)
+110 silly packumentCache full:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+111 silly fetch manifest jiti@>=1.21.0
+112 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+113 http fetch GET 200 https://registry.npmjs.org/jiti 57ms (cache miss)
+114 silly packumentCache full:https://registry.npmjs.org/jiti set size:undefined disposed:false
+115 silly fetch manifest less@^4.0.0
+116 silly packumentCache full:https://registry.npmjs.org/less cache-miss
+117 http fetch GET 200 https://registry.npmjs.org/less 63ms (cache miss)
+118 silly packumentCache full:https://registry.npmjs.org/less set size:undefined disposed:false
+119 silly fetch manifest sass@^1.70.0
+120 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+121 http fetch GET 200 https://registry.npmjs.org/sass 95ms (cache miss)
+122 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+123 silly fetch manifest sass-embedded@^1.70.0
+124 silly packumentCache full:https://registry.npmjs.org/sass-embedded cache-miss
+125 http fetch GET 200 https://registry.npmjs.org/sass-embedded 54ms (cache miss)
+126 silly packumentCache full:https://registry.npmjs.org/sass-embedded set size:undefined disposed:false
+127 silly fetch manifest stylus@>=0.54.8
+128 silly packumentCache full:https://registry.npmjs.org/stylus cache-miss
+129 http fetch GET 200 https://registry.npmjs.org/stylus 43ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/stylus set size:undefined disposed:false
+131 silly fetch manifest sugarss@^5.0.0
+132 silly packumentCache full:https://registry.npmjs.org/sugarss cache-miss
+133 http fetch GET 200 https://registry.npmjs.org/sugarss 35ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/sugarss set size:undefined disposed:false
+135 silly fetch manifest postcss@^8.3.3
+136 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+137 http fetch GET 200 https://registry.npmjs.org/postcss 75ms (cache miss)
+138 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+139 silly fetch manifest terser@^5.16.0
+140 silly packumentCache full:https://registry.npmjs.org/terser cache-miss
+141 http fetch GET 200 https://registry.npmjs.org/terser 90ms (cache miss)
+142 silly packumentCache full:https://registry.npmjs.org/terser set size:undefined disposed:false
+143 silly fetch manifest tsx@^4.8.1
+144 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+145 http fetch GET 200 https://registry.npmjs.org/tsx 52ms (cache miss)
+146 silly packumentCache full:https://registry.npmjs.org/tsx set size:undefined disposed:false
+147 silly fetch manifest yaml@^2.4.2
+148 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+149 http fetch GET 200 https://registry.npmjs.org/yaml 54ms (cache miss)
+150 silly packumentCache full:https://registry.npmjs.org/yaml set size:undefined disposed:false
+151 silly fetch manifest react@latest
+152 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+153 http fetch GET 200 https://registry.npmjs.org/react 435ms (cache miss)
+154 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+155 silly fetch manifest react-dom@latest
+156 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+157 http fetch GET 200 https://registry.npmjs.org/react-dom 463ms (cache miss)
+158 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+159 silly placeDep ROOT react@19.3.0 OK for:  want: latest
+160 silly placeDep ROOT react-dom@19.3.0 OK for:  want: latest
+161 silly placeDep ROOT vite@8.3.0 OK for:  want: latest
+162 silly fetch manifest scheduler@^0.28.0
+163 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+164 silly fetch manifest postcss@^8.5.28
+165 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+166 silly fetch manifest rolldown@~1.2.6
+167 silly packumentCache full:https://registry.npmjs.org/rolldown cache-miss
+168 silly fetch manifest picomatch@^4.0.7
+169 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+170 silly fetch manifest tinyglobby@^0.2.17
+171 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+172 silly fetch manifest lightningcss@^1.33.0
+173 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+174 silly fetch manifest fsevents@~2.3.3
+175 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+176 http cache https://registry.npmjs.org/postcss 38ms (cache hit)
+177 silly packumentCache full:https://registry.npmjs.org/postcss set size:766699 disposed:false
+178 http fetch GET 200 https://registry.npmjs.org/tinyglobby 150ms (cache miss)
+179 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:undefined disposed:false
+180 http fetch GET 200 https://registry.npmjs.org/lightningcss 220ms (cache miss)
+181 silly packumentCache full:https://registry.npmjs.org/lightningcss set size:undefined disposed:false
+182 http fetch GET 200 https://registry.npmjs.org/picomatch 246ms (cache miss)
+183 silly packumentCache full:https://registry.npmjs.org/picomatch set size:undefined disposed:false
+184 http fetch GET 200 https://registry.npmjs.org/rolldown 267ms (cache miss)
+185 silly packumentCache full:https://registry.npmjs.org/rolldown set size:undefined disposed:false
+186 http fetch GET 200 https://registry.npmjs.org/fsevents 293ms (cache miss)
+187 silly packumentCache full:https://registry.npmjs.org/fsevents set size:undefined disposed:false
+188 http fetch GET 200 https://registry.npmjs.org/scheduler 580ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/scheduler set size:undefined disposed:false
+190 silly placeDep ROOT scheduler@0.28.0 OK for: react-dom@19.3.0 want: ^0.28.0
+191 silly placeDep ROOT fsevents@2.3.3 OK for: vite@8.3.0 want: ~2.3.3
+192 silly placeDep ROOT lightningcss@1.33.0 OK for: vite@8.3.0 want: ^1.33.0
+193 silly placeDep ROOT picomatch@4.0.7 OK for: vite@8.3.0 want: ^4.0.7
+194 silly placeDep ROOT postcss@8.5.28 OK for: vite@8.3.0 want: ^8.5.28
+195 silly placeDep ROOT rolldown@1.2.9 OK for: vite@8.3.0 want: ~1.2.6
+196 silly placeDep ROOT tinyglobby@0.2.17 OK for: vite@8.3.0 want: ^0.2.17
+197 silly fetch manifest detect-libc@^2.0.3
+198 silly packumentCache full:https://registry.npmjs.org/detect-libc cache-miss
+199 silly fetch manifest lightningcss-darwin-x64@1.33.0
+200 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 cache-miss
+201 silly fetch manifest lightningcss-linux-x64-gnu@1.33.0
+202 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu cache-miss
+203 silly fetch manifest lightningcss-win32-x64-msvc@1.33.0
+204 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-x64-msvc cache-miss
+205 silly fetch manifest lightningcss-win32-arm64-msvc@1.33.0
+206 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc cache-miss
+207 silly fetch manifest lightningcss-darwin-arm64@1.33.0
+208 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 cache-miss
+209 silly fetch manifest lightningcss-linux-arm64-gnu@1.33.0
+210 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu cache-miss
+211 silly fetch manifest lightningcss-linux-arm-gnueabihf@1.33.0
+212 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf cache-miss
+213 silly fetch manifest lightningcss-linux-arm64-musl@1.33.0
+214 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl cache-miss
+215 silly fetch manifest lightningcss-linux-x64-musl@1.33.0
+216 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl cache-miss
+217 silly fetch manifest lightningcss-freebsd-x64@1.33.0
+218 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 cache-miss
+219 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-arm64-msvc 39ms (cache miss)
+220 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc set size:undefined disposed:false
+221 silly fetch manifest lightningcss-android-arm64@1.33.0
+222 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 cache-miss
+223 http fetch GET 200 https://registry.npmjs.org/detect-libc 55ms (cache miss)
+224 silly packumentCache full:https://registry.npmjs.org/detect-libc set size:undefined disposed:false
+225 silly fetch manifest nanoid@^3.3.18
+226 silly packumentCache full:https://registry.npmjs.org/nanoid cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/lightningcss-android-arm64 40ms (cache miss)
+228 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 set size:undefined disposed:false
+229 silly fetch manifest picocolors@^1.1.1
+230 silly packumentCache full:https://registry.npmjs.org/picocolors cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc 83ms (cache miss)
+232 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-x64-msvc set size:undefined disposed:false
+233 silly fetch manifest source-map-js@^1.2.1
+234 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-arm64 85ms (cache miss)
+236 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 set size:undefined disposed:false
+237 silly fetch manifest @oxc-project/types@=0.150.0
+238 silly packumentCache full:https://registry.npmjs.org/@oxc-project%2ftypes cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-x64 95ms (cache miss)
+240 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 set size:undefined disposed:false
+241 silly fetch manifest @rolldown/pluginutils@^1.0.0
+242 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils cache-miss
+243 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-gnu 101ms (cache miss)
+244 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu set size:undefined disposed:false
+245 silly fetch manifest @rolldown/binding-darwin-x64@1.2.9
+246 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 cache-miss
+247 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf 125ms (cache miss)
+248 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf set size:undefined disposed:false
+249 silly fetch manifest @rolldown/binding-freebsd-x64@1.2.9
+250 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 cache-miss
+251 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-gnu 128ms (cache miss)
+252 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu set size:undefined disposed:false
+253 silly fetch manifest @rolldown/binding-darwin-arm64@1.2.9
+254 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 cache-miss
+255 http fetch GET 200 https://registry.npmjs.org/lightningcss-freebsd-x64 132ms (cache miss)
+256 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 set size:undefined disposed:false
+257 silly fetch manifest @rolldown/binding-android-arm64@1.2.9
+258 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 cache-miss
+259 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-musl 151ms (cache miss)
+260 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl set size:undefined disposed:false
+261 silly fetch manifest @rolldown/binding-linux-x64-gnu@1.2.9
+262 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu cache-miss
+263 http fetch GET 200 https://registry.npmjs.org/nanoid 101ms (cache miss)
+264 silly packumentCache full:https://registry.npmjs.org/nanoid set size:undefined disposed:false
+265 silly fetch manifest @rolldown/binding-linux-x64-musl@1.2.9
+266 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl cache-miss
+267 http fetch GET 200 https://registry.npmjs.org/picocolors 81ms (cache miss)
+268 silly packumentCache full:https://registry.npmjs.org/picocolors set size:undefined disposed:false
+269 silly fetch manifest @rolldown/binding-win32-x64-msvc@1.2.9
+270 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc cache-miss
+271 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-musl 164ms (cache miss)
+272 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl set size:undefined disposed:false
+273 silly fetch manifest @rolldown/binding-linux-arm64-gnu@1.2.9
+274 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu cache-miss
+275 http fetch GET 200 https://registry.npmjs.org/source-map-js 311ms (cache miss)
+276 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:undefined disposed:false
+277 silly fetch manifest @rolldown/binding-linux-ppc64-gnu@1.2.9
+278 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu cache-miss
+279 http fetch GET 200 https://registry.npmjs.org/@oxc-project%2ftypes 320ms (cache miss)
+280 silly packumentCache full:https://registry.npmjs.org/@oxc-project%2ftypes set size:undefined disposed:false
+281 silly fetch manifest @rolldown/binding-linux-s390x-gnu@1.2.9
+282 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu cache-miss
+283 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fpluginutils 318ms (cache miss)
+284 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils set size:undefined disposed:false
+285 silly fetch manifest @rolldown/binding-android-arm-eabi@1.2.9
+286 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm-eabi cache-miss
+287 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 317ms (cache miss)
+288 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 set size:undefined disposed:false
+289 silly fetch manifest @rolldown/binding-linux-arm64-musl@1.2.9
+290 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl cache-miss
+291 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 371ms (cache miss)
+292 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 set size:undefined disposed:false
+293 silly fetch manifest @rolldown/binding-win32-arm64-msvc@1.2.9
+294 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc cache-miss
+295 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 385ms (cache miss)
+296 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 set size:undefined disposed:false
+297 silly fetch manifest @rolldown/binding-openharmony-arm64@1.2.9
+298 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 cache-miss
+299 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu 359ms (cache miss)
+300 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu set size:undefined disposed:false
+301 silly fetch manifest @rolldown/binding-linux-arm-gnueabihf@1.2.9
+302 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf cache-miss
+303 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 571ms (cache miss)
+304 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 set size:undefined disposed:false
+305 silly fetch manifest fdir@^6.5.0
+306 silly packumentCache full:https://registry.npmjs.org/fdir cache-miss
+307 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu 314ms (cache miss)
+308 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu set size:undefined disposed:false
+309 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu 302ms (cache miss)
+310 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu set size:undefined disposed:false
+311 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-android-arm-eabi 295ms (cache miss)
+312 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm-eabi set size:undefined disposed:false
+313 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu 565ms (cache miss)
+314 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu set size:undefined disposed:false
+315 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc 568ms (cache miss)
+316 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc set size:undefined disposed:false
+317 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 236ms (cache miss)
+318 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 set size:undefined disposed:false
+319 http fetch GET 200 https://registry.npmjs.org/fdir 112ms (cache miss)
+320 silly packumentCache full:https://registry.npmjs.org/fdir set size:undefined disposed:false
+321 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf 363ms (cache miss)
+322 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf set size:undefined disposed:false
+323 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc 465ms (cache miss)
+324 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc set size:undefined disposed:false
+325 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl 538ms (cache miss)
+326 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl set size:undefined disposed:false
+327 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl 846ms (cache miss)
+328 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl set size:undefined disposed:false
+329 silly placeDep ROOT detect-libc@2.1.2 OK for: lightningcss@1.33.0 want: ^2.0.3
+330 silly placeDep ROOT lightningcss-android-arm64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+331 silly placeDep ROOT lightningcss-darwin-arm64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+332 silly placeDep ROOT lightningcss-darwin-x64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+333 silly placeDep ROOT lightningcss-freebsd-x64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+334 silly placeDep ROOT lightningcss-linux-arm-gnueabihf@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+335 silly placeDep ROOT lightningcss-linux-arm64-gnu@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+336 silly placeDep ROOT lightningcss-linux-arm64-musl@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+337 silly placeDep ROOT lightningcss-linux-x64-gnu@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+338 silly placeDep ROOT lightningcss-linux-x64-musl@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+339 silly placeDep ROOT lightningcss-win32-arm64-msvc@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+340 silly placeDep ROOT lightningcss-win32-x64-msvc@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+341 silly placeDep ROOT nanoid@3.3.19 OK for: postcss@8.5.28 want: ^3.3.18
+342 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.28 want: ^1.1.1
+343 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.5.28 want: ^1.2.1
+344 silly placeDep ROOT @oxc-project/types@0.150.0 OK for: rolldown@1.2.9 want: =0.150.0
+345 silly placeDep ROOT @rolldown/binding-android-arm-eabi@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+346 silly placeDep ROOT @rolldown/binding-android-arm64@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+347 silly placeDep ROOT @rolldown/binding-darwin-arm64@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+348 silly placeDep ROOT @rolldown/binding-darwin-x64@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+349 silly placeDep ROOT @rolldown/binding-freebsd-x64@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+350 silly placeDep ROOT @rolldown/binding-linux-arm-gnueabihf@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+351 silly placeDep ROOT @rolldown/binding-linux-arm64-gnu@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+352 silly placeDep ROOT @rolldown/binding-linux-arm64-musl@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+353 silly placeDep ROOT @rolldown/binding-linux-ppc64-gnu@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+354 silly placeDep ROOT @rolldown/binding-linux-s390x-gnu@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+355 silly placeDep ROOT @rolldown/binding-linux-x64-gnu@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+356 silly placeDep ROOT @rolldown/binding-linux-x64-musl@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+357 silly placeDep ROOT @rolldown/binding-openharmony-arm64@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+358 silly placeDep ROOT @rolldown/binding-win32-arm64-msvc@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+359 silly placeDep ROOT @rolldown/binding-win32-x64-msvc@1.2.9 OK for: rolldown@1.2.9 want: 1.2.9
+360 silly placeDep ROOT @rolldown/pluginutils@1.0.1 OK for: rolldown@1.2.9 want: ^1.0.0
+361 silly fetch manifest picomatch@^4.0.4
+362 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+363 http cache https://registry.npmjs.org/picomatch 10ms (cache hit)
+364 silly packumentCache full:https://registry.npmjs.org/picomatch set size:134451 disposed:false
+365 silly placeDep ROOT fdir@6.5.0 OK for: tinyglobby@0.2.17 want: ^6.5.0
+366 silly reify moves {}
+367 silly audit bulk request {
+367 silly audit   react: [ '19.3.0' ],
+367 silly audit   'react-dom': [ '19.3.0' ],
+367 silly audit   vite: [ '8.3.0' ],
+367 silly audit   scheduler: [ '0.28.0' ],
+367 silly audit   fsevents: [ '2.3.3' ],
+367 silly audit   lightningcss: [ '1.33.0' ],
+367 silly audit   picomatch: [ '4.0.7' ],
+367 silly audit   postcss: [ '8.5.28' ],
+367 silly audit   rolldown: [ '1.2.9' ],
+367 silly audit   tinyglobby: [ '0.2.17' ],
+367 silly audit   'detect-libc': [ '2.1.2' ],
+367 silly audit   'lightningcss-android-arm64': [ '1.33.0' ],
+367 silly audit   'lightningcss-darwin-arm64': [ '1.33.0' ],
+367 silly audit   'lightningcss-darwin-x64': [ '1.33.0' ],
+367 silly audit   'lightningcss-freebsd-x64': [ '1.33.0' ],
+367 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.33.0' ],
+367 silly audit   'lightningcss-linux-arm64-gnu': [ '1.33.0' ],
+367 silly audit   'lightningcss-linux-arm64-musl': [ '1.33.0' ],
+367 silly audit   'lightningcss-linux-x64-gnu': [ '1.33.0' ],
+367 silly audit   'lightningcss-linux-x64-musl': [ '1.33.0' ],
+367 silly audit   'lightningcss-win32-arm64-msvc': [ '1.33.0' ],
+367 silly audit   'lightningcss-win32-x64-msvc': [ '1.33.0' ],
+367 silly audit   nanoid: [ '3.3.19' ],
+367 silly audit   picocolors: [ '1.1.1' ],
+367 silly audit   'source-map-js': [ '1.2.1' ],
+367 silly audit   '@oxc-project/types': [ '0.150.0' ],
+367 silly audit   '@rolldown/binding-android-arm-eabi': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-android-arm64': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-darwin-arm64': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-darwin-x64': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-freebsd-x64': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.2.9' ],
+367 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.2.9' ],
+367 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+367 silly audit   fdir: [ '6.5.0' ]
+367 silly audit }
+368 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+369 http cache @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz 0ms (cache hit)
+370 http cache @oxc-project/types@https://registry.npmjs.org/@oxc-project/types/-/types-0.150.0.tgz 0ms (cache hit)
+371 http cache @rolldown/binding-win32-x64-msvc@https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.9.tgz 1ms (cache hit)
+372 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 0ms (cache hit)
+373 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.19.tgz 0ms (cache hit)
+374 http cache lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz 0ms (cache hit)
+375 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+376 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+377 http cache rolldown@https://registry.npmjs.org/rolldown/-/rolldown-1.2.9.tgz 0ms (cache hit)
+378 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+379 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.28.tgz 0ms (cache hit)
+380 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+381 http cache scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz 0ms (cache hit)
+382 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz 0ms (cache hit)
+383 http cache vite@https://registry.npmjs.org/vite/-/vite-8.3.0.tgz 0ms (cache hit)
+384 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+385 silly tarball no local data for @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz. Extracting by manifest.
+386 silly tarball no local data for @oxc-project/types@https://registry.npmjs.org/@oxc-project/types/-/types-0.150.0.tgz. Extracting by manifest.
+387 silly tarball no local data for @rolldown/binding-win32-x64-msvc@https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.9.tgz. Extracting by manifest.
+388 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+389 http cache react@https://registry.npmjs.org/react/-/react-19.3.0.tgz 0ms (cache hit)
+390 http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz 0ms (cache hit)
+391 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.19.tgz. Extracting by manifest.
+392 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz. Extracting by manifest.
+393 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+394 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+395 silly tarball no local data for rolldown@https://registry.npmjs.org/rolldown/-/rolldown-1.2.9.tgz. Extracting by manifest.
+396 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz. Extracting by manifest.
+397 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.28.tgz. Extracting by manifest.
+398 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz. Extracting by manifest.
+399 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz. Extracting by manifest.
+400 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz. Extracting by manifest.
+401 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-8.3.0.tgz. Extracting by manifest.
+402 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-19.3.0.tgz. Extracting by manifest.
+403 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz. Extracting by manifest.
+404 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 96ms (cache miss)
+405 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 106ms (cache miss)
+406 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 120ms (cache miss)
+407 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.19.tgz 122ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/@oxc-project/types/-/types-0.150.0.tgz 129ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz 139ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 169ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/react/-/react-19.3.0.tgz 198ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz 224ms (cache miss)
+413 http fetch GET 200 https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz 245ms (cache miss)
+414 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 263ms (cache miss)
+415 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 356ms
+416 silly audit report {}
+417 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 365ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.28.tgz 475ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/rolldown/-/rolldown-1.2.9.tgz 704ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-8.3.0.tgz 1156ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz 2381ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz 2985ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.9.tgz 4281ms (cache miss)
+424 silly ADD node_modules/fdir
+425 silly ADD node_modules/@rolldown/pluginutils
+426 silly ADD node_modules/@rolldown/binding-win32-x64-msvc
+427 silly ADD node_modules/@oxc-project/types
+428 silly ADD node_modules/source-map-js
+429 silly ADD node_modules/picocolors
+430 silly ADD node_modules/nanoid
+431 silly ADD node_modules/lightningcss-win32-x64-msvc
+432 silly ADD node_modules/detect-libc
+433 silly ADD node_modules/tinyglobby
+434 silly ADD node_modules/rolldown
+435 silly ADD node_modules/postcss
+436 silly ADD node_modules/picomatch
+437 silly ADD node_modules/lightningcss
+438 silly ADD node_modules/scheduler
+439 silly ADD node_modules/vite
+440 silly ADD node_modules/react-dom
+441 silly ADD node_modules/react
+442 verbose cwd C:\Users\PRADEEP BANSAL\Documents\Codex\2026-09-19\mak
+443 verbose os Windows_NT 10.0.26200
+444 verbose node v24.20.0
+445 verbose npm  v11.19.0
+446 notice
+446 notice New major version of npm available! 11.19.0 -> 12.0.2
+446 notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2
+446 notice To update run: npm install -g npm@12.0.2
+446 notice  { force: true, Symbol(proc-log.meta): true }
+447 verbose exit 0
+448 info ok
